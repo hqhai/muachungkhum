@@ -20,7 +20,10 @@
       "Bash(cat:*)",
       "Bash(git init:*)",
       "Bash(git remote add:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\n🐕 Initial commit: Mua Chung Khum - SHIBA INU Anime Theme\n\n✨ Features:\n- Full-stack .NET 8 + Vue.js 3 application\n- SHIBA INU mascot with cute animations\n- Anime-themed UI with beige/cream color palette\n- Group buying and expense splitting system\n- Automatic debt calculation\n- JWT authentication + Google OAuth support\n\n🎨 Frontend:\n- Vue 3 + Vite + Pinia\n- SHIBA INU loading animations\n- Interactive mascot component\n- Bottom navigation bar\n- Responsive list layouts\n\n🚀 Backend:\n- .NET 8 Minimal APIs\n- Entity Framework Core 8\n- PostgreSQL database\n- ASP.NET Identity\n- Swagger documentation\n\n🐕 Generated with Claude Code\nEOF\n)\")",
+      "Bash(git push:*)",
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []
