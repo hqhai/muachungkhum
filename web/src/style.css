@@ -1,0 +1,162 @@
+/* SHIBA INU Anime Theme - Color Palette */
+:root {
+  --shiba-primary: #eab676;
+  --shiba-light-1: #ecbd84;
+  --shiba-light-2: #eec591;
+  --shiba-light-3: #f0cc9f;
+  --shiba-light-4: #f2d3ad;
+  --shiba-light-5: #f5dbbb;
+  --shiba-light-6: #f7e2c8;
+  --shiba-light-7: #f9e9d6;
+  --shiba-light-8: #fbf0e4;
+  --shiba-light-9: #fdf8f1;
+  --shiba-white: #ffffff;
+  --shiba-text: #6b5d4f;
+  --shiba-text-light: #9d8b7a;
+  --shiba-shadow: rgba(234, 182, 118, 0.15);
+  --shiba-accent: #ff9a76;
+  --shiba-success: #a8d5ba;
+  --shiba-error: #ffb4a2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive, sans-serif;
+  background: linear-gradient(135deg, var(--shiba-light-9) 0%, var(--shiba-light-7) 100%);
+  color: var(--shiba-text);
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+  padding-bottom: 80px; /* Space for bottom nav */
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Anime-style buttons */
+.btn {
+  padding: 12px 24px;
+  border: 3px solid var(--shiba-primary);
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  box-shadow: 0 4px 0 var(--shiba-light-2);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--shiba-light-2);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--shiba-primary) 0%, var(--shiba-light-2) 100%);
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--shiba-light-2), 0 8px 20px var(--shiba-shadow);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, var(--shiba-light-4) 0%, var(--shiba-light-6) 100%);
+  color: var(--shiba-text);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--shiba-light-4), 0 8px 20px var(--shiba-shadow);
+}
+
+/* Cute card style */
+.card {
+  background: var(--shiba-white);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 20px var(--shiba-shadow);
+  margin-bottom: 15px;
+  border: 3px solid var(--shiba-light-5);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px var(--shiba-shadow);
+}
+
+/* Paw print decoration */
+.card::before {
+  content: '🐾';
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  opacity: 0.1;
+  font-size: 40px;
+}
+
+/* Anime input fields */
+input, select, textarea {
+  width: 100%;
+  padding: 12px 16px;
+  margin: 8px 0;
+  border: 3px solid var(--shiba-light-4);
+  border-radius: 15px;
+  font-size: 14px;
+  background: var(--shiba-light-9);
+  color: var(--shiba-text);
+  transition: all 0.3s ease;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--shiba-primary);
+  background: var(--shiba-white);
+  box-shadow: 0 0 0 3px var(--shiba-shadow);
+  transform: scale(1.02);
+}
+
+.error {
+  color: var(--shiba-error);
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.success {
+  color: var(--shiba-success);
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+/* Cute loading animation */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  animation: bounce 1s infinite;
+}
